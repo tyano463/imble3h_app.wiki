@@ -3,6 +3,9 @@
 - [test_hogp_250324_for_usb.zip](https://github.com/user-attachments/files/19496671/test_hogp_250324_for_usb.zip)
 - [test_hogp_250326_hispeed.zip](https://github.com/user-attachments/files/19496672/test_hogp_250326_hispeed.zip)
 - [test_hogp_250327_1200baud.zip](https://github.com/user-attachments/files/19496673/test_hogp_250327_1200baud.zip)
+- [test_hogp_keyboard.zip](https://github.com/user-attachments/files/19502011/test_hogp_keyboard.zip)
+- [test_hogp_keyboard_2nd.zip](https://github.com/user-attachments/files/19502012/test_hogp_keyboard_2nd.zip)
+- [test_hogp_keyboard_3rd.zip](https://github.com/user-attachments/files/19502013/test_hogp_keyboard_3rd.zip)
 
 <details>
 <summary>continuous_test.ttl</summary>
